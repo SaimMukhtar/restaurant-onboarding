@@ -8,9 +8,11 @@ import { useColorScheme } from '@/hooks/useColorScheme';
 
 export default function RootLayout() {
   const colorScheme = useColorScheme();
-  const [loaded] = useFonts({
-    SpaceMono: require('../assets/fonts/SpaceMono-Regular.ttf'),
-  });
+      const [loaded] = useFonts({
+      SpaceMono: require('../assets/fonts/SpaceMono-Regular.ttf'),
+      OvertheRainbow: require('../assets/fonts/OvertheRainbow.ttf'),
+      oswald: require('../assets/fonts/Oswald-Regular.ttf'),
+    });
 
   if (!loaded) {
     // Async font loading only occurs in development.
